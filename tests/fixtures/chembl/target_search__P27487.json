@@ -1,0 +1,16 @@
+{
+ "targets": [
+  {
+   "target_chembl_id": "CHEMBL284",
+   "pref_name": "Dipeptidyl peptidase IV",
+   "target_type": "SINGLE PROTEIN",
+   "organism": "Homo sapiens",
+   "tax_id": 9606,
+   "target_components": [
+    {
+     "accession": "P27487"
+    }
+   ]
+  }
+ ]
+}

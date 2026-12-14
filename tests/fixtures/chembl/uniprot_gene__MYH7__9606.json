@@ -1,0 +1,24 @@
+{
+ "results": [
+  {
+   "entryType": "UniProtKB reviewed (Swiss-Prot)",
+   "primaryAccession": "P12883",
+   "uniProtkbId": "MYH7_HUMAN",
+   "proteinDescription": {
+    "recommendedName": {
+     "fullName": {
+      "value": "Myosin-7"
+     }
+    }
+   },
+   "genes": [
+    {
+     "geneName": {
+      "value": "MYH7"
+     },
+     "synonyms": []
+    }
+   ]
+  }
+ ]
+}

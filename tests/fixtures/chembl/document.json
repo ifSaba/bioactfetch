@@ -1,0 +1,44 @@
+{
+ "documents": [
+  {
+   "document_chembl_id": "CHEMBL1139622",
+   "title": "Fixture title 1 for CHEMBL1139622, not a real paper title",
+   "journal": "Fixture J",
+   "year": 2005,
+   "doi": "10.0000/fixture-1",
+   "pubmed_id": 90000001
+  },
+  {
+   "document_chembl_id": "CHEMBL1144288",
+   "title": "Fixture title 2 for CHEMBL1144288, not a real paper title",
+   "journal": "Fixture J",
+   "year": 2005,
+   "doi": "10.0000/fixture-2",
+   "pubmed_id": 90000002
+  },
+  {
+   "document_chembl_id": "CHEMBL1137046",
+   "title": "Fixture title 3 for CHEMBL1137046, not a real paper title",
+   "journal": "Fixture J",
+   "year": 2005,
+   "doi": "10.0000/fixture-3",
+   "pubmed_id": 90000003
+  },
+  {
+   "document_chembl_id": "CHEMBL1141929",
+   "title": "Fixture title 4 for CHEMBL1141929, not a real paper title",
+   "journal": "Fixture J",
+   "year": 2005,
+   "doi": "10.0000/fixture-4",
+   "pubmed_id": 90000004
+  },
+  {
+   "document_chembl_id": "CHEMBL1139555",
+   "title": "Fixture title 5 for CHEMBL1139555, not a real paper title",
+   "journal": "Fixture J",
+   "year": 2005,
+   "doi": "10.0000/fixture-5",
+   "pubmed_id": 90000005
+  }
+ ]
+}

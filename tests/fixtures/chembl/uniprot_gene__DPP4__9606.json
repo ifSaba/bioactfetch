@@ -1,0 +1,31 @@
+{
+ "results": [
+  {
+   "entryType": "UniProtKB reviewed (Swiss-Prot)",
+   "primaryAccession": "P27487",
+   "uniProtkbId": "DPP4_HUMAN",
+   "proteinDescription": {
+    "recommendedName": {
+     "fullName": {
+      "value": "Dipeptidyl peptidase 4"
+     }
+    }
+   },
+   "genes": [
+    {
+     "geneName": {
+      "value": "DPP4"
+     },
+     "synonyms": [
+      {
+       "value": "ADCP2"
+      },
+      {
+       "value": "CD26"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

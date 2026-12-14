@@ -1,0 +1,40 @@
+{
+ "results": [
+  {
+   "primaryAccession": "P12883",
+   "uniProtkbId": "MYH7_HUMAN",
+   "proteinDescription": {
+    "recommendedName": {
+     "fullName": {
+      "value": "Myosin-7"
+     }
+    }
+   },
+   "genes": [
+    {
+     "geneName": {
+      "value": "TWOWAY"
+     }
+    }
+   ]
+  },
+  {
+   "primaryAccession": "P27487",
+   "uniProtkbId": "DPP4_HUMAN",
+   "proteinDescription": {
+    "recommendedName": {
+     "fullName": {
+      "value": "Dipeptidyl peptidase 4"
+     }
+    }
+   },
+   "genes": [
+    {
+     "geneName": {
+      "value": "TWOWAY"
+     }
+    }
+   ]
+  }
+ ]
+}

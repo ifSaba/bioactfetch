@@ -1,0 +1,7 @@
+BindingDB Reactant_set_id	Ligand SMILES	Ligand InChI	Ligand InChI Key	BindingDB MonomerID	BindingDB Ligand Name	Target Name	Target Source Organism According to Curator or DataSource	Ki (nM)	IC50 (nM)	Kd (nM)	EC50 (nM)	kon (M-1-s-1)	koff (s-1)	pH	Temp (C)	Curation/DataSource	Article DOI	BindingDB Entry DOI	PMID	PubChem AID	Patent Number	Authors	Institution	Link to Ligand in BindingDB	UniProt (SwissProt) Primary ID of Target Chain	UniProt (SwissProt) Secondary ID of Target Chain
+1001	N[C@@H](CC(=O)N1CCn2cnnc2C1)Cc1ccc(F)c(F)c1			50001	test-1	Dipeptidyl peptidase 8	Homo sapiens	120	38					7.4	25	Curated from the literature by BindingDB	10.1021/jm000000a		12345678			A Author	Some University		Q6V1X1	
+1002	CCc1nnc2n1CCN(C(=O)C[C@H](N)Cc1ccc(F)c(F)c1)C2			50002	test-2	Dipeptidyl peptidase 9	Homo sapiens		>100000					7.4	25	Curated from the literature by BindingDB			12345679			A Author	Some University		Q86TI2	
+1003	N[C@@H](CC(=O)N1CCn2cnnc2C1)Cc1ccc(F)c(F)c1.Cl			50003	test-1 HCl	Dipeptidyl peptidase 8	Homo sapiens		42					7.4	25	ChEMBL			12345678			A Author	Some University		Q6V1X1	
+1004	c1ccccc1C(=O)Nc1ccccc1C(=O)O.CC(=O)Oc1ccccc1C(=O)O			50004	mixture	Dipeptidyl peptidase 8	Homo sapiens		500					7.4	25	ChEMBL			12345680			A Author	Some University		Q6V1X1	
+1005	CC(=O)Oc1ccccc1C(=O)O			50005	aspirin	Dipeptidyl peptidase 4	Homo sapiens		25					7.4	25	ChEMBL			12345681			A Author	Some University		P27487	
+1006	C1CC(			50006	broken	Dipeptidyl peptidase 8	Homo sapiens		10					7.4	25	ChEMBL			12345682			A Author	Some University		Q6V1X1	

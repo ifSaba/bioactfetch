@@ -1,0 +1,17 @@
+{
+ "targets": [
+  {
+   "target_chembl_id": "CHEMBL4793",
+   "pref_name": "Dipeptidyl peptidase 9",
+   "target_type": "SINGLE PROTEIN",
+   "organism": "Homo sapiens",
+   "tax_id": 9606,
+   "target_components": [
+    {
+     "accession": "Q86TI2",
+     "component_description": "Dipeptidyl peptidase 9"
+    }
+   ]
+  }
+ ]
+}

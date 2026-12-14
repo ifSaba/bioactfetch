@@ -1,0 +1,24 @@
+{
+ "results": [
+  {
+   "entryType": "UniProtKB reviewed (Swiss-Prot)",
+   "primaryAccession": "Q6V1X1",
+   "uniProtkbId": "DPP8_HUMAN",
+   "proteinDescription": {
+    "recommendedName": {
+     "fullName": {
+      "value": "Dipeptidyl peptidase 8"
+     }
+    }
+   },
+   "genes": [
+    {
+     "geneName": {
+      "value": "DPP8"
+     },
+     "synonyms": []
+    }
+   ]
+  }
+ ]
+}

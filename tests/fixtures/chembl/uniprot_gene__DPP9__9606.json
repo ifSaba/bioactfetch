@@ -1,0 +1,24 @@
+{
+ "results": [
+  {
+   "entryType": "UniProtKB reviewed (Swiss-Prot)",
+   "primaryAccession": "Q86TI2",
+   "uniProtkbId": "DPP9_HUMAN",
+   "proteinDescription": {
+    "recommendedName": {
+     "fullName": {
+      "value": "Dipeptidyl peptidase 9"
+     }
+    }
+   },
+   "genes": [
+    {
+     "geneName": {
+      "value": "DPP9"
+     },
+     "synonyms": []
+    }
+   ]
+  }
+ ]
+}
